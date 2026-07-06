@@ -1,0 +1,16 @@
+.venv/
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.git/
+.gitignore
+.dockerignore
+Dockerfile
+README.md
+requirements-dev.txt
+.env

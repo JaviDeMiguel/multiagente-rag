@@ -1,0 +1,22 @@
+[
+  {
+    "question": "¿Qué es LangGraph y qué permiten sus aristas condicionales?",
+    "ground_truth": "LangGraph modela aplicaciones con LLMs como grafos de estado; las aristas condicionales enrutan el flujo según el estado y permiten ciclos.",
+    "relevant_doc_ids": ["langgraph"]
+  },
+  {
+    "question": "¿Cuáles son las tres fases del flujo típico de RAG?",
+    "ground_truth": "Indexado, recuperación y generación.",
+    "relevant_doc_ids": ["rag"]
+  },
+  {
+    "question": "¿Qué guardrails de entrada existen en sistemas GenAI?",
+    "ground_truth": "Detección de inyección de prompts, detección de PII y control de alcance temático.",
+    "relevant_doc_ids": ["guardrails"]
+  },
+  {
+    "question": "¿Qué expone un servidor MCP y para qué sirve?",
+    "ground_truth": "Expone recursos, prompts y herramientas mediante un protocolo uniforme para que cualquier cliente compatible los use.",
+    "relevant_doc_ids": ["mcp"]
+  }
+]
